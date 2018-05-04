@@ -4,3 +4,4 @@
   * [2호선](https://github.com/Darkttd/seed_at_minecraft/wiki/2%ED%98%B8%EC%84%A0)
   * 3호선
   * [중앙선](https://github.com/Darkttd/seed_at_minecraft/wiki/%EC%A4%91%EC%95%99%EC%84%A0)
+* [엔더 체스트 할당](https://github.com/Darkttd/seed_at_minecraft/wiki/EnderStorage%EC%9D%98-Ender-Chest-%ED%95%A0%EB%8B%B9-%EB%AA%A9%EB%A1%9D)
