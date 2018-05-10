@@ -5,3 +5,6 @@
 
 ## 철도
 * Blue-Blue-Blue : 1호선 카트함
+
+## 자동화
+* Red-Red-Red : 위더 자동 사냥
